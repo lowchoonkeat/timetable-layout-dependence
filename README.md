@@ -118,6 +118,8 @@ The addresses in `data_sources.csv` may stop working or serve a newer file; comp
   of that file differs from the one in `results/model_summary.json`.
 - In `code/exp_h.py`, the path of an old cache folder is now read from `STAIR_AUTO_OLD_CACHE` (default: the current
   cache folder), so the hash of that file differs from the one in `results/hybrid_freeze.json`.
+- Git stores all files with LF line endings, but some originals had CRLF. The recorded SHA-256 values are those of the
+  originals, so for these files a hash matches only after LF is changed to CRLF. The text is the same.
 - In the docstring of `paper/data/make_round9.py`, a local path was replaced by a placeholder.
 - In `code/tests/`, some example strings (person names, room
   and course codes) were replaced by invented ones.
