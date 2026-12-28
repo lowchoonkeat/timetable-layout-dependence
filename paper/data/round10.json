@@ -1,0 +1,4505 @@
+{
+ "about": "Numbers of round 10 and of the v4 corrections -> paper/data/round10.json.",
+ "numbers": {
+  "s.excelsior.pages": {
+   "value": 120,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.excelsior.reference_events": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.excelsior.units": {
+   "value": 120,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.excelsior.M0.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M2b.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M2b.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M2b.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M2b.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M2b.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M2b.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M2b.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M2b.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M2b.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M2b.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M2b.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0_no_adapter.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0_no_adapter.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0_no_adapter.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0_no_adapter.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0_no_adapter.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M0_no_adapter.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0_no_adapter.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0_no_adapter.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0_no_adapter.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M0_no_adapter.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4_no_adapter.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4_no_adapter.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4_no_adapter.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4_no_adapter.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4_no_adapter.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4_no_adapter.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4_no_adapter.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4_no_adapter.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4_no_adapter.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.M4_no_adapter.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.H.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.H.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.H.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.H.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.H.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.H.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.H.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.H.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.H.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.H.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.H.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S_without_repair.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S_without_repair.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S_without_repair.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S_without_repair.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S_without_repair.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S_without_repair.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S_without_repair.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S_without_repair.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S_without_repair.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S_without_repair.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.S_without_repair.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen.TP": {
+   "value": 64,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen.FP": {
+   "value": 1705,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen.FN": {
+   "value": 1224,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen.F1": {
+   "value": 4.19,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen.coverage": {
+   "value": 137.34,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen.selective_risk": {
+   "value": 96.38,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen.field.course": {
+   "value": 36.96,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen.field.weekday": {
+   "value": 96.51,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen.field.start": {
+   "value": 90.68,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen.field.end": {
+   "value": 40.3,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen.field.venue": {
+   "value": 35.17,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen_no_empty_room.TP": {
+   "value": 64,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen_no_empty_room.FP": {
+   "value": 1128,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen_no_empty_room.FN": {
+   "value": 1224,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen_no_empty_room.F1": {
+   "value": 5.16,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen_no_empty_room.coverage": {
+   "value": 92.55,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen_no_empty_room.selective_risk": {
+   "value": 94.63,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.qwen_no_empty_room.field.course": {
+   "value": 36.88,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen_no_empty_room.field.weekday": {
+   "value": 69.25,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen_no_empty_room.field.start": {
+   "value": 65.3,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen_no_empty_room.field.end": {
+   "value": 30.05,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.qwen_no_empty_room.field.venue": {
+   "value": 35.17,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.excelsior.best_of_M4_H.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.best_of_M4_H.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.best_of_M4_H.FN": {
+   "value": 1288,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.best_of_M4_H.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.best_of_M4_H.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.best_of_M4_H.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-M4.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-M4.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-M4.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-H.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-H.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-H.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-qwen.diff": {
+   "value": -4.19,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-qwen.low": {
+   "value": -7.05,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-qwen.high": {
+   "value": -1.86,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-M0.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-M0.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.S-M0.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4-M4_no_adapter.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4-M4_no_adapter.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.excelsior.M4-M4_no_adapter.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.pages": {
+   "value": 18,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.tcd.reference_events": {
+   "value": 468,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.tcd.units": {
+   "value": 18,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.tcd.M0.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0.FN": {
+   "value": 468,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M2b.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M2b.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M2b.FN": {
+   "value": 468,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M2b.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M2b.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M2b.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M2b.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M2b.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M2b.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M2b.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M2b.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4.FN": {
+   "value": 468,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0_no_adapter.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0_no_adapter.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0_no_adapter.FN": {
+   "value": 468,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0_no_adapter.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0_no_adapter.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M0_no_adapter.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0_no_adapter.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0_no_adapter.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0_no_adapter.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M0_no_adapter.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4_no_adapter.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4_no_adapter.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4_no_adapter.FN": {
+   "value": 468,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4_no_adapter.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4_no_adapter.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4_no_adapter.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4_no_adapter.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4_no_adapter.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4_no_adapter.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.M4_no_adapter.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.H.TP": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.H.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.H.FN": {
+   "value": 465,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.H.F1": {
+   "value": 1.27,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.H.coverage": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.H.selective_risk": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.H.field.course": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.H.field.weekday": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.H.field.start": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.H.field.end": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.H.field.venue": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S.TP": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S.FN": {
+   "value": 465,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S.F1": {
+   "value": 1.27,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S.coverage": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S.selective_risk": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S.field.course": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S.field.weekday": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S.field.start": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S.field.end": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S.field.venue": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S_without_repair.TP": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S_without_repair.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S_without_repair.FN": {
+   "value": 465,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S_without_repair.F1": {
+   "value": 1.27,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S_without_repair.coverage": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S_without_repair.selective_risk": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S_without_repair.field.course": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S_without_repair.field.weekday": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S_without_repair.field.start": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S_without_repair.field.end": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.S_without_repair.field.venue": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen.TP": {
+   "value": 157,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen.FP": {
+   "value": 445,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen.FN": {
+   "value": 311,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen.F1": {
+   "value": 29.35,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen.coverage": {
+   "value": 128.63,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen.selective_risk": {
+   "value": 73.92,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen.field.course": {
+   "value": 72.44,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen.field.weekday": {
+   "value": 97.65,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen.field.start": {
+   "value": 80.56,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen.field.end": {
+   "value": 69.87,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen.field.venue": {
+   "value": 56.84,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen_no_empty_room.TP": {
+   "value": 157,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen_no_empty_room.FP": {
+   "value": 439,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen_no_empty_room.FN": {
+   "value": 311,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen_no_empty_room.F1": {
+   "value": 29.51,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen_no_empty_room.coverage": {
+   "value": 127.35,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen_no_empty_room.selective_risk": {
+   "value": 73.66,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.qwen_no_empty_room.field.course": {
+   "value": 72.44,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen_no_empty_room.field.weekday": {
+   "value": 97.44,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen_no_empty_room.field.start": {
+   "value": 80.13,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen_no_empty_room.field.end": {
+   "value": 69.66,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.qwen_no_empty_room.field.venue": {
+   "value": 56.84,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.tcd.best_of_M4_H.TP": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.best_of_M4_H.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.best_of_M4_H.FN": {
+   "value": 465,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.best_of_M4_H.F1": {
+   "value": 1.27,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.best_of_M4_H.coverage": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.best_of_M4_H.selective_risk": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-M4.diff": {
+   "value": 1.27,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-M4.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-M4.high": {
+   "value": 4.34,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-H.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-H.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-H.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-qwen.diff": {
+   "value": -28.07,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-qwen.low": {
+   "value": -40.53,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-qwen.high": {
+   "value": -17.42,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-M0.diff": {
+   "value": 1.27,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-M0.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.S-M0.high": {
+   "value": 4.34,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4-M4_no_adapter.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4-M4_no_adapter.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.tcd.M4-M4_no_adapter.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.pages": {
+   "value": 97,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.laikipia.reference_events": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.laikipia.units": {
+   "value": 97,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.laikipia.M0.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M2b.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M2b.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M2b.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M2b.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M2b.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M2b.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M2b.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M2b.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M2b.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M2b.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M2b.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0_no_adapter.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0_no_adapter.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0_no_adapter.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0_no_adapter.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0_no_adapter.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M0_no_adapter.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0_no_adapter.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0_no_adapter.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0_no_adapter.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M0_no_adapter.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4_no_adapter.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4_no_adapter.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4_no_adapter.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4_no_adapter.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4_no_adapter.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4_no_adapter.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4_no_adapter.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4_no_adapter.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4_no_adapter.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.M4_no_adapter.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.H.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.H.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.H.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.H.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.H.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.H.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.H.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.H.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.H.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.H.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.H.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S_without_repair.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S_without_repair.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S_without_repair.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S_without_repair.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S_without_repair.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S_without_repair.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S_without_repair.field.course": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S_without_repair.field.weekday": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S_without_repair.field.start": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S_without_repair.field.end": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.S_without_repair.field.venue": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen.TP": {
+   "value": 179,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen.FP": {
+   "value": 1159,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen.FN": {
+   "value": 868,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen.F1": {
+   "value": 15.01,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen.coverage": {
+   "value": 127.79,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen.selective_risk": {
+   "value": 86.62,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen.field.course": {
+   "value": 89.68,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen.field.weekday": {
+   "value": 95.8,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen.field.start": {
+   "value": 47.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen.field.end": {
+   "value": 36.1,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen.field.venue": {
+   "value": 92.36,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen_no_empty_room.TP": {
+   "value": 179,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen_no_empty_room.FP": {
+   "value": 994,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen_no_empty_room.FN": {
+   "value": 868,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen_no_empty_room.F1": {
+   "value": 16.13,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen_no_empty_room.coverage": {
+   "value": 112.03,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen_no_empty_room.selective_risk": {
+   "value": 84.74,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.qwen_no_empty_room.field.course": {
+   "value": 89.11,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen_no_empty_room.field.weekday": {
+   "value": 95.22,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen_no_empty_room.field.start": {
+   "value": 47.09,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen_no_empty_room.field.end": {
+   "value": 34.67,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.qwen_no_empty_room.field.venue": {
+   "value": 92.84,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "post hoc"
+  },
+  "s.laikipia.best_of_M4_H.TP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.best_of_M4_H.FP": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.best_of_M4_H.FN": {
+   "value": 1047,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.best_of_M4_H.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.best_of_M4_H.coverage": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.best_of_M4_H.selective_risk": {
+   "value": null,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-M4.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-M4.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-M4.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-H.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-H.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-H.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-qwen.diff": {
+   "value": -15.01,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-qwen.low": {
+   "value": -20.77,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-qwen.high": {
+   "value": -10.67,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-M0.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-M0.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.S-M0.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4-M4_no_adapter.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4-M4_no_adapter.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.laikipia.M4-M4_no_adapter.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M0.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M2b.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M4.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M0_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M4_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.H.F1": {
+   "value": 0.42,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S.F1": {
+   "value": 0.42,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S_without_repair.F1": {
+   "value": 0.42,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M4_repair.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.qwen.F1": {
+   "value": 16.18,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.qwen_no_empty_room.F1": {
+   "value": 16.93,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.best_of_M4_H.F1": {
+   "value": 0.42,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-M4.diff": {
+   "value": 0.42,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-M4.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-M4.high": {
+   "value": 1.43,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-H.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-H.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-H.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-qwen.diff": {
+   "value": -15.76,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-qwen.low": {
+   "value": -20.48,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-qwen.high": {
+   "value": -11.84,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-M0.diff": {
+   "value": 0.42,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-M0.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.S-M0.high": {
+   "value": 1.43,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M4-M4_no_adapter.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M4-M4_no_adapter.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.M4-M4_no_adapter.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.P1": {
+   "value": "supported",
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.pooled.P2": {
+   "value": "not supported",
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M0.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M2b.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M4.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M0_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M4_no_adapter.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.H.F1": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S.F1": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S_without_repair.F1": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M4_repair.F1": {
+   "value": 0.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.qwen.F1": {
+   "value": 22.18,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.qwen_no_empty_room.F1": {
+   "value": 22.82,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.best_of_M4_H.F1": {
+   "value": 0.64,
+   "unit": "%",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-M4.diff": {
+   "value": 0.64,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-M4.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-M4.high": {
+   "value": 2.17,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-H.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-H.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-H.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-qwen.diff": {
+   "value": -21.54,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-qwen.low": {
+   "value": -28.53,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-qwen.high": {
+   "value": -15.7,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-M0.diff": {
+   "value": 0.64,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-M0.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.S-M0.high": {
+   "value": 2.17,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M4-M4_no_adapter.diff": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M4-M4_no_adapter.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.M4-M4_no_adapter.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.P1": {
+   "value": "supported",
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.without_excelsior.P2": {
+   "value": "not supported",
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.total_reference_events": {
+   "value": 2803,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.total_pages": {
+   "value": 235,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "descriptive"
+  },
+  "s.S_accepted": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "s.S_accepted_correct": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto/results/results_S.json",
+   "label": "prespecified"
+  },
+  "qwen_fields.excelsior.course": {
+   "value": 31.34,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.excelsior.course_room": {
+   "value": 10.6,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.excelsior.course_room_day": {
+   "value": 10.27,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.excelsior.day_time": {
+   "value": 30.23,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.excelsior.all": {
+   "value": 4.19,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.tcd.course": {
+   "value": 66.73,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.tcd.course_room": {
+   "value": 45.79,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.tcd.course_room_day": {
+   "value": 45.79,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.tcd.day_time": {
+   "value": 61.68,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.tcd.all": {
+   "value": 29.35,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.laikipia.course": {
+   "value": 79.41,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.laikipia.course_room": {
+   "value": 76.65,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.laikipia.course_room_day": {
+   "value": 75.89,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.laikipia.day_time": {
+   "value": 15.43,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.laikipia.all": {
+   "value": 15.01,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.mean.course": {
+   "value": 59.16,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.mean.course_room": {
+   "value": 44.35,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.mean.course_room_day": {
+   "value": 43.99,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.mean.day_time": {
+   "value": 35.78,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.mean.all": {
+   "value": 16.18,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "dev.M0.COMSATS": {
+   "value": 88.23,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M0.DSU": {
+   "value": 97.6,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M0.TARUMT": {
+   "value": 96.52,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M0.Bahria": {
+   "value": 38.82,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M0.AUCSE": {
+   "value": 96.32,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M0.mean": {
+   "value": 83.5,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M2b.COMSATS": {
+   "value": 92.05,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M2b.DSU": {
+   "value": 95.21,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M2b.TARUMT": {
+   "value": 89.33,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M2b.Bahria": {
+   "value": 38.3,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M2b.AUCSE": {
+   "value": 96.32,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M2b.mean": {
+   "value": 82.24,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M4.COMSATS": {
+   "value": 97.23,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M4.DSU": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M4.TARUMT": {
+   "value": 97.45,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M4.Bahria": {
+   "value": 39.01,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M4.AUCSE": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.M4.mean": {
+   "value": 83.9,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.H.COMSATS": {
+   "value": 96.38,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.H.DSU": {
+   "value": 89.02,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.H.TARUMT": {
+   "value": 59.43,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.H.Bahria": {
+   "value": 65.46,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.H.AUCSE": {
+   "value": 16.71,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.H.mean": {
+   "value": 65.4,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S.COMSATS": {
+   "value": 97.23,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S.DSU": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S.TARUMT": {
+   "value": 97.45,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S.Bahria": {
+   "value": 65.46,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S.AUCSE": {
+   "value": 94.21,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S.mean": {
+   "value": 90.87,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S_without_repair.COMSATS": {
+   "value": 97.23,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S_without_repair.DSU": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S_without_repair.TARUMT": {
+   "value": 97.45,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S_without_repair.Bahria": {
+   "value": 65.46,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S_without_repair.AUCSE": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.S_without_repair.mean": {
+   "value": 89.19,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.best_of_M4_H.COMSATS": {
+   "value": 97.23,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.best_of_M4_H.DSU": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.best_of_M4_H.TARUMT": {
+   "value": 98.36,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.best_of_M4_H.Bahria": {
+   "value": 66.87,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.best_of_M4_H.AUCSE": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.best_of_M4_H.mean": {
+   "value": 89.65,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.loso.COMSATS": {
+   "value": 97.23,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.loso.DSU": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.loso.TARUMT": {
+   "value": 97.45,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.loso.Bahria": {
+   "value": 65.46,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.loso.AUCSE": {
+   "value": 94.21,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.loso.mean": {
+   "value": 90.87,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.loso.mean_without_repair": {
+   "value": 89.19,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.configurations": {
+   "value": 12,
+   "unit": "",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "descriptive"
+  },
+  "dev.selected": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "descriptive"
+  },
+  "dev.bahria.score_H": {
+   "value": 0.862,
+   "unit": "",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.bahria.score_M4": {
+   "value": 0.859,
+   "unit": "",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.bahria.tied_configurations": {
+   "value": 11,
+   "unit": "",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.bahria.tied_low": {
+   "value": 57.98,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "dev.bahria.tied_high": {
+   "value": 65.46,
+   "unit": "%",
+   "source": "stair-auto/results/dev_s.json",
+   "label": "exploratory"
+  },
+  "stop.excelsior.no_grid": {
+   "value": 5,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.no_events": {
+   "value": 115,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.events_pages": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.events": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.reason.table_too_small": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.reason.fewer_than_12_boxes": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.reason.no_accepted_header_row": {
+   "value": 5,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.reason.fewer_than_3_day_cells": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.cells": {
+   "value": 1439,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.roles_withheld": {
+   "value": true,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.roles_margin": {
+   "value": 0.0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.templates": {
+   "value": 1,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.template_positions": {
+   "value": 2,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.H_units": {
+   "value": 229,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.H_units_fewer_than_two_positions": {
+   "value": 160,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.H_units_tie": {
+   "value": 38,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.H_units_support": {
+   "value": 31,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.H_units_decided": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.excelsior.H_cells": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.no_grid": {
+   "value": 4,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.no_events": {
+   "value": 13,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.events_pages": {
+   "value": 1,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.events": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.reason.table_too_small": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.reason.fewer_than_12_boxes": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.reason.no_accepted_header_row": {
+   "value": 1,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.reason.fewer_than_3_day_cells": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.cells": {
+   "value": 542,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.roles_withheld": {
+   "value": true,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.roles_margin": {
+   "value": 0.0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.templates": {
+   "value": 1,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.template_positions": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.H_units": {
+   "value": 31,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.H_units_fewer_than_two_positions": {
+   "value": 30,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.H_units_tie": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.H_units_support": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.H_units_decided": {
+   "value": 1,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.tcd.H_cells": {
+   "value": 3,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.no_grid": {
+   "value": 97,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.no_events": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.events_pages": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.events": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.reason.table_too_small": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.reason.fewer_than_12_boxes": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.reason.no_accepted_header_row": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.reason.fewer_than_3_day_cells": {
+   "value": 97,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.day_cells_found": {
+   "value": 1,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.day_cells_shifted": {
+   "value": 4,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.pages_with_five_days_without_bar": {
+   "value": 97,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "stop.laikipia.cells": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/s10/final (make_round10.py, image-only grid stage) and results/preds_s",
+   "label": "post hoc"
+  },
+  "file.run.normal.AB-A.diff": {
+   "value": -0.42,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.normal.AB-A.low": {
+   "value": -0.84,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.normal.AB-A.high": {
+   "value": -0.08,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.normal.AB-A.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.run.normal.AB-B.diff": {
+   "value": -0.54,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.normal.AB-B.low": {
+   "value": -1.29,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.normal.AB-B.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.normal.AB-B.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.run.lowres.AB-A.diff": {
+   "value": 12.24,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.lowres.AB-A.low": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.lowres.AB-A.high": {
+   "value": 20.89,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.lowres.AB-A.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.run.lowres.AB-B.diff": {
+   "value": -0.61,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.lowres.AB-B.low": {
+   "value": -3.33,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.lowres.AB-B.high": {
+   "value": 2.26,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.lowres.AB-B.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.run.occlude.AB-A.diff": {
+   "value": -0.0,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.occlude.AB-A.low": {
+   "value": -0.17,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.occlude.AB-A.high": {
+   "value": 0.33,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.occlude.AB-A.units": {
+   "value": 12,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.run.occlude.AB-B.diff": {
+   "value": -3.04,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.occlude.AB-B.low": {
+   "value": -8.45,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.occlude.AB-B.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.run.occlude.AB-B.units": {
+   "value": 12,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.given.normal.AB-A.diff": {
+   "value": 1.59,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.normal.AB-A.low": {
+   "value": 0.52,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.normal.AB-A.high": {
+   "value": 3.16,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.normal.AB-A.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.given.normal.AB-B.diff": {
+   "value": 0.25,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.normal.AB-B.low": {
+   "value": -2.33,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.normal.AB-B.high": {
+   "value": 2.71,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.normal.AB-B.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.given.lowres.AB-A.diff": {
+   "value": 15.72,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.lowres.AB-A.low": {
+   "value": 3.41,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.lowres.AB-A.high": {
+   "value": 24.03,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.lowres.AB-A.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.given.lowres.AB-B.diff": {
+   "value": 2.57,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.lowres.AB-B.low": {
+   "value": 0.51,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.lowres.AB-B.high": {
+   "value": 5.07,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.lowres.AB-B.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.given.occlude.AB-A.diff": {
+   "value": 5.46,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.occlude.AB-A.low": {
+   "value": 3.11,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.occlude.AB-A.high": {
+   "value": 9.61,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.occlude.AB-A.units": {
+   "value": 12,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.given.occlude.AB-B.diff": {
+   "value": 0.52,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.occlude.AB-B.low": {
+   "value": -4.98,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.occlude.AB-B.high": {
+   "value": 3.04,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.given.occlude.AB-B.units": {
+   "value": 12,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.times.normal.AB-A.diff": {
+   "value": 1.25,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.normal.AB-A.low": {
+   "value": 0.42,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.normal.AB-A.high": {
+   "value": 2.69,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.normal.AB-A.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.times.normal.AB-B.diff": {
+   "value": 0.25,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.normal.AB-B.low": {
+   "value": -2.33,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.normal.AB-B.high": {
+   "value": 2.71,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.normal.AB-B.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.times.lowres.AB-A.diff": {
+   "value": 8.39,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.lowres.AB-A.low": {
+   "value": 0.64,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.lowres.AB-A.high": {
+   "value": 12.56,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.lowres.AB-A.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.times.lowres.AB-B.diff": {
+   "value": 2.67,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.lowres.AB-B.low": {
+   "value": 0.51,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.lowres.AB-B.high": {
+   "value": 5.41,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.lowres.AB-B.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.times.occlude.AB-A.diff": {
+   "value": 4.82,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.occlude.AB-A.low": {
+   "value": 2.76,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.occlude.AB-A.high": {
+   "value": 8.61,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.occlude.AB-A.units": {
+   "value": 12,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.times.occlude.AB-B.diff": {
+   "value": 0.42,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.occlude.AB-B.low": {
+   "value": -5.7,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.occlude.AB-B.high": {
+   "value": 3.07,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.times.occlude.AB-B.units": {
+   "value": 12,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.full-qwen25.diff": {
+   "value": 36.9,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-qwen25.low": {
+   "value": 10.11,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-qwen25.high": {
+   "value": 64.12,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-qwen25.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.full-trivia.diff": {
+   "value": -11.34,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-trivia.low": {
+   "value": -32.58,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-trivia.high": {
+   "value": 7.14,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-trivia.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.full-qwen35.diff": {
+   "value": -7.12,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-qwen35.low": {
+   "value": -30.51,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-qwen35.high": {
+   "value": 15.61,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.full-qwen35.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.hybrid-full.diff": {
+   "value": 26.45,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.hybrid-full.low": {
+   "value": 7.98,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.hybrid-full.high": {
+   "value": 45.59,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.hybrid-full.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.hybrid-qwen.diff": {
+   "value": 19.33,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.hybrid-qwen.low": {
+   "value": -7.29,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.hybrid-qwen.high": {
+   "value": 39.17,
+   "unit": "points",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "exploratory"
+  },
+  "file.hybrid-qwen.units": {
+   "value": 13,
+   "unit": "",
+   "source": "saved per-page counts of stair-auto/results, summed by source file (make_round10.py)",
+   "label": "descriptive"
+  },
+  "file.single.F1.value": {
+   "value": 40.6,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "file.single.F1.low": {
+   "value": 14.48,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "file.single.F1.high": {
+   "value": 66.7,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "file.single.coverage.value": {
+   "value": 56.48,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "file.single.coverage.low": {
+   "value": 34.36,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "file.single.coverage.high": {
+   "value": 83.09,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "file.single.risk.value": {
+   "value": 43.75,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "file.single.risk.low": {
+   "value": 16.25,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "file.single.risk.high": {
+   "value": 76.88,
+   "unit": "%",
+   "source": "paper/data/intervals.json (bahria_by_file)",
+   "label": "descriptive"
+  },
+  "aucse.qwen_all.TP": {
+   "value": 7,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_all.FP": {
+   "value": 299,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_all.FN": {
+   "value": 186,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_all.F1": {
+   "value": 2.81,
+   "unit": "%",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_all.coverage": {
+   "value": 158.55,
+   "unit": "%",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_all.selective_risk": {
+   "value": 97.71,
+   "unit": "%",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_with_room.TP": {
+   "value": 7,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_with_room.FP": {
+   "value": 223,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_with_room.FN": {
+   "value": 186,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_with_room.F1": {
+   "value": 3.31,
+   "unit": "%",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_with_room.coverage": {
+   "value": 119.17,
+   "unit": "%",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "aucse.qwen_with_room.selective_risk": {
+   "value": 96.96,
+   "unit": "%",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round10.py)",
+   "label": "post hoc"
+  },
+  "vote.differ": {
+   "value": 734,
+   "unit": "",
+   "source": "preds_i8/ext_i8/tarumt202601_i8/preds_normal.json and cached readings (make_round10.py)",
+   "label": "post hoc"
+  },
+  "vote.space_only": {
+   "value": 731,
+   "unit": "",
+   "source": "preds_i8/ext_i8/tarumt202601_i8/preds_normal.json and cached readings (make_round10.py)",
+   "label": "post hoc"
+  },
+  "vote.room_accuracy.single.clean": {
+   "value": 98.3,
+   "unit": "%",
+   "source": "stair-auto/results/results_EXT_tarumt202601_i8.json",
+   "label": "post hoc"
+  },
+  "vote.room_accuracy.single.blur": {
+   "value": 63.62,
+   "unit": "%",
+   "source": "stair-auto/results/results_EXT_tarumt202601_i8.json",
+   "label": "post hoc"
+  },
+  "vote.room_accuracy.single.jpeg40": {
+   "value": 96.56,
+   "unit": "%",
+   "source": "stair-auto/results/results_EXT_tarumt202601_i8.json",
+   "label": "post hoc"
+  },
+  "vote.room_accuracy.single.half": {
+   "value": 93.12,
+   "unit": "%",
+   "source": "stair-auto/results/results_EXT_tarumt202601_i8.json",
+   "label": "post hoc"
+  },
+  "vote.room_accuracy.vote.clean": {
+   "value": 88.97,
+   "unit": "%",
+   "source": "stair-auto/results/results_EXT_tarumt202601_i8.json",
+   "label": "post hoc"
+  },
+  "vote.room_accuracy.vote.blur": {
+   "value": 49.86,
+   "unit": "%",
+   "source": "stair-auto/results/results_EXT_tarumt202601_i8.json",
+   "label": "post hoc"
+  },
+  "vote.room_accuracy.vote.jpeg40": {
+   "value": 89.07,
+   "unit": "%",
+   "source": "stair-auto/results/results_EXT_tarumt202601_i8.json",
+   "label": "post hoc"
+  },
+  "vote.room_accuracy.vote.half": {
+   "value": 89.26,
+   "unit": "%",
+   "source": "stair-auto/results/results_EXT_tarumt202601_i8.json",
+   "label": "post hoc"
+  },
+  "tarumt60.files": {
+   "value": 31,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "descriptive"
+  },
+  "method.single_reader": {
+   "value": "rec_env5",
+   "unit": "",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.reader_F1.rec_env5": {
+   "value": 88.03,
+   "unit": "%",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.reader_F1.rec_ppv4": {
+   "value": 71.4,
+   "unit": "%",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.reader_F1.rec_server": {
+   "value": 24.49,
+   "unit": "%",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.reader_F1.win_x3sharp": {
+   "value": 17.11,
+   "unit": "%",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.reader_F1.win_x2": {
+   "value": 14.93,
+   "unit": "%",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.reader_F1.win_bin": {
+   "value": 6.27,
+   "unit": "%",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.min_text_height": {
+   "value": 5.2,
+   "unit": "px",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.shape_height_factor": {
+   "value": 2.0,
+   "unit": "",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.shape_solid_share": {
+   "value": 0.4,
+   "unit": "",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.threshold_logit": {
+   "value": -3.21,
+   "unit": "",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "method.threshold_probability": {
+   "value": 0.039,
+   "unit": "",
+   "source": "stair-auto/results/freeze_i8.json, stairauto/pipeline.py, confusion.py",
+   "label": "descriptive"
+  },
+  "crc.timetables": {
+   "value": 77,
+   "unit": "",
+   "source": "cached observations auto_i8/it2 and the frozen model (make_round10.py)",
+   "label": "descriptive"
+  },
+  "crc.empty_timetables": {
+   "value": 11,
+   "unit": "",
+   "source": "cached observations auto_i8/it2 and the frozen model (make_round10.py)",
+   "label": "descriptive"
+  },
+  "crc.accepted_on_empty": {
+   "value": 0,
+   "unit": "",
+   "source": "cached observations auto_i8/it2 and the frozen model (make_round10.py)",
+   "label": "post hoc"
+  },
+  "crc.threshold_probability_without_empty": {
+   "value": 0.353,
+   "unit": "",
+   "source": "cached observations auto_i8/it2 and the frozen model (make_round10.py)",
+   "label": "post hoc"
+  },
+  "data.excelsior.files": {
+   "value": 120,
+   "unit": "",
+   "source": "external-r10-excelsior/reference.json",
+   "label": "descriptive"
+  },
+  "data.excelsior.excluded_on_tested_pages": {
+   "value": 298,
+   "unit": "",
+   "source": "external-r10-excelsior/reference.json",
+   "label": "descriptive"
+  },
+  "data.excelsior.excluded.no_day_or_row": {
+   "value": 3,
+   "unit": "",
+   "source": "external-r10-excelsior/reference.json",
+   "label": "descriptive"
+  },
+  "data.excelsior.excluded.no_room": {
+   "value": 120,
+   "unit": "",
+   "source": "external-r10-excelsior/reference.json",
+   "label": "descriptive"
+  },
+  "data.excelsior.excluded.not_printed": {
+   "value": 175,
+   "unit": "",
+   "source": "external-r10-excelsior/reference.json",
+   "label": "descriptive"
+  },
+  "data.tcd.files": {
+   "value": 18,
+   "unit": "",
+   "source": "external-r10-tcd/reference.json",
+   "label": "descriptive"
+  },
+  "data.tcd.excluded_on_tested_pages": {
+   "value": 69,
+   "unit": "",
+   "source": "external-r10-tcd/reference.json",
+   "label": "descriptive"
+  },
+  "data.tcd.excluded.no_room": {
+   "value": 69,
+   "unit": "",
+   "source": "external-r10-tcd/reference.json",
+   "label": "descriptive"
+  },
+  "data.laikipia.files": {
+   "value": 1,
+   "unit": "",
+   "source": "external-r10-laikipia/reference.json",
+   "label": "descriptive"
+  },
+  "data.laikipia.excluded_on_tested_pages": {
+   "value": 29,
+   "unit": "",
+   "source": "external-r10-laikipia/reference.json",
+   "label": "descriptive"
+  },
+  "data.laikipia.excluded.no_room": {
+   "value": 29,
+   "unit": "",
+   "source": "external-r10-laikipia/reference.json",
+   "label": "descriptive"
+  },
+  "stop.bahria.pages": {
+   "value": 115,
+   "unit": "",
+   "source": "h_final base.pkl and saved predictions (make_round10.py)",
+   "label": "post hoc"
+  },
+  "stop.bahria.no_grid": {
+   "value": 16,
+   "unit": "",
+   "source": "h_final base.pkl and saved predictions (make_round10.py)",
+   "label": "post hoc"
+  },
+  "stop.bahria.no_events": {
+   "value": 12,
+   "unit": "",
+   "source": "h_final base.pkl and saved predictions (make_round10.py)",
+   "label": "post hoc"
+  },
+  "stop.bahria.events_pages": {
+   "value": 87,
+   "unit": "",
+   "source": "h_final base.pkl and saved predictions (make_round10.py)",
+   "label": "post hoc"
+  },
+  "stop.aucse.pages": {
+   "value": 42,
+   "unit": "",
+   "source": "h_final base.pkl and saved predictions (make_round10.py)",
+   "label": "post hoc"
+  },
+  "stop.aucse.no_grid": {
+   "value": 0,
+   "unit": "",
+   "source": "h_final base.pkl and saved predictions (make_round10.py)",
+   "label": "post hoc"
+  },
+  "stop.aucse.no_events": {
+   "value": 14,
+   "unit": "",
+   "source": "h_final base.pkl and saved predictions (make_round10.py)",
+   "label": "post hoc"
+  },
+  "stop.aucse.events_pages": {
+   "value": 28,
+   "unit": "",
+   "source": "h_final base.pkl and saved predictions (make_round10.py)",
+   "label": "post hoc"
+  },
+  "qwen_fields.laikipia.all_morning_from_7": {
+   "value": 15.26,
+   "unit": "%",
+   "source": "stair-auto/results/preds_s/*/preds.json + external-r10-*/reference.json (make_round10.py)",
+   "label": "post hoc"
+  }
+ }
+}
