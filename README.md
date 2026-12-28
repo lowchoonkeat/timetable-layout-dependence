@@ -17,6 +17,27 @@ Full system, standard condition, in percent (F1 / coverage / selective risk):
 - With the page layout taken from the reference (a diagnostic, not the method's performance):
   Bahria 83.89 / 93.23 / 13.06, TAR UMT 92.71 / 98.75 / 6.70.
 
+## RQ5 follow-up: Hybrid
+
+Hybrid takes the field roles (which text position is the course and which is the venue) from the strings that
+Qwen3.5-9B returns for the page. It keeps the geometry of the frozen method for times. F1 in percent on clean
+pages:
+
+| Set | Status | Hybrid | Full system | Single OCR | Hybrid minus full system, points [95% interval] |
+| --- | --- | --- | --- | --- | --- |
+| AUCSE | prespecified | 16.71 | 85.79 | 96.32 | −69.08 [−89.74, −53.65] |
+| Bahria | exploratory | 65.46 | 39.01 | 38.82 | +26.45 [+18.98, +34.21] |
+| TAR UMT 202601 | exploratory | 56.73 | 98.44 | 97.29 | −41.71 [−58.14, −29.12] |
+
+- **The prespecified test failed.** AUCSE is the summer school timetable of Adamas University, obtained through
+  aucse.in.
+- Post hoc, component A lowered F1 at AUCSE: full system minus Single OCR is −10.53 [−29.17, 0.00]. A turned 20
+  events from right to wrong and none from wrong to right.
+- The Bahria and TAR UMT results are exploratory, because these data had been seen before. The values of the full
+  system here are for clean pages, so they differ from those under "Main result".
+- The AUCSE reference is extracted automatically from the text layer of the PDF. It was checked only by AI, not by a
+  person.
+
 ## Contents
 
 | Path | What it is |
@@ -24,9 +45,16 @@ Full system, standard condition, in percent (F1 / coverage / selective risk):
 | `code/` | Method, evaluation and experiment scripts, `stairauto` package, unit tests, requirement files |
 | `code/export_public_counts.py` | Made the files in `results/` from private result files (cannot be run from this repository) |
 | `paper/` | Scripts for the numbers, tables and figures of the paper, with `numbers.json` and `intervals.json` |
-| `results/counts_*.json` | Per timetable, variant and condition: correct, wrong and reference event counts, under neutral ids |
+| `results/counts_bahria2026.json`, `counts_tarumt202601.json` | Per timetable, variant and condition: correct, wrong and reference event counts, under neutral ids |
 | `results/model_summary.json` | Numbers of the frozen model (weights, thresholds) and SHA-256 hashes of the frozen sources |
 | `results/verify_counts.py` | Recomputes F1, coverage and selective risk from the count files |
+| `code/exp_h.py`, `exp_h_final.py`, `stairauto/roles_vlm.py` | Hybrid: development, freeze and test runs, role choice |
+| `code/stairauto/ref_aucse.py`, `ref_chula.py`, `ref_newgrid.py` | Reference readers for the schools considered in the follow-up |
+| `code/export_round9_counts.py` | Made `counts_round9_*.json` and `hybrid_freeze.json` (cannot be run from this repository) |
+| `paper/data/make_round9.py`, `round9.json` | Numbers of the follow-up, including the post hoc analysis |
+| `results/counts_round9_*.json` | Counts of the follow-up per variant and, except TAR UMT, per bootstrap unit |
+| `results/hybrid_freeze.json` | What was frozen before the test: configuration, code hashes, model files, test PDF hash |
+| `results/verify_round9.py` | Recomputes the follow-up numbers from the count files |
 | `data_sources.csv` | Public timetable files used: pages, size, SHA-256 and source address |
 
 In the count files, `normal` is the standard condition (clean, blurred, JPEG and half-size images pooled).
@@ -37,10 +65,19 @@ Needs only Python 3 (standard library). From the repository root:
 
 ```
 python results/verify_counts.py
+python results/verify_round9.py
+python results/verify_round9.py --intervals
 ```
+
+The last command also recomputes the paired bootstrap intervals of AUCSE and Bahria and needs numpy.
 
 Names in the files and in the paper: `M0` Single OCR, `M1` Vote, `M2` A, `M2b` B, `M3` A+B, `M4` full system,
 `M4-noA` and `M4-noB` full system without A or B. The other variants are extra ablations.
+
+In the follow-up files, `H` is Hybrid and `qwen` is the events as Qwen3.5-9B returns them. `M4_cleanbatch` is the full
+system with only the clean pages as its batch (AUCSE only). `H-agree-1.0` accepts a Hybrid event only where the model
+output has an event with the same weekday, course and venue at similarity 1.0. It is descriptive only: no agreement
+level was selected in development, so the second prespecified claim was not tested.
 
 ## Install and run the tests
 
@@ -55,7 +92,7 @@ py -3.11 -m venv .venv
 .venv\Scripts\python.exe -X utf8 -m unittest discover -s tests
 ```
 
-Result in the authors' CPU environment: 104 tests, 87 pass, 11 are skipped and 6 end in an error.
+Result in the authors' CPU environment: 108 tests, 91 pass, 11 are skipped and 6 end in an error.
 
 - Skipped: 6 need the Bahria PDFs, 1 needs TAR UMT PDFs, and 4 need the freeze records, which are not included
   (their skip message says "not frozen yet").
@@ -66,9 +103,12 @@ Result in the authors' CPU environment: 104 tests, 87 pass, 11 are skipped and 6
 - Timetable PDFs and images, all TAR UMT material, the text read by the recognizers, the reference strings, the
   training pairs of the model and the project log. They contain names of staff or belong to the universities.
 - Recognition and vision-language models (third-party downloads).
+- For the follow-up: the AUCSE PDF (see `data_sources.csv`), the predictions of the model and of all variants, and any
+  TAR UMT numbers below the pooled totals.
 
 As a consequence, **the experiments cannot be rerun end to end from this repository alone**. Scripts that need the
-missing files stop with a file error; this includes `paper/data/*.py` and `paper/tables/make_tables.py`.
+missing files stop with a file error; this includes `paper/data/*.py` (also `make_round9.py`), `code/exp_h.py`,
+`code/exp_h_final.py` and `paper/tables/make_tables.py`.
 `paper/figures/fig1` to `fig6` run from `numbers.json` (they need matplotlib); `fig7` needs the Bahria PDFs.
 The addresses in `data_sources.csv` may stop working or serve a newer file; compare the SHA-256.
 
@@ -76,6 +116,9 @@ The addresses in `data_sources.csv` may stop working or serve a newer file; comp
 
 - One line of `code/stairauto/config.py` differs (the default cache folder is now `.cache` under `code/`), so the hash
   of that file differs from the one in `results/model_summary.json`.
+- In `code/exp_h.py`, the path of an old cache folder is now read from `STAIR_AUTO_OLD_CACHE` (default: the current
+  cache folder), so the hash of that file differs from the one in `results/hybrid_freeze.json`.
+- In the docstring of `paper/data/make_round9.py`, a local path was replaced by a placeholder.
 - In `code/tests/`, some example strings (person names, room
   and course codes) were replaced by invented ones.
 

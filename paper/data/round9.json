@@ -1,0 +1,2027 @@
+{
+ "about": "Numbers of the follow-up round (round 9: Hybrid, AUCSE) -> paper/data/round9.json.",
+ "numbers": {
+  "aucse.pages": {
+   "value": 42,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "descriptive"
+  },
+  "aucse.reference_events": {
+   "value": 193,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "descriptive"
+  },
+  "aucse.units": {
+   "value": 21,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "descriptive"
+  },
+  "aucse.single.TP": {
+   "value": 183,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.FP": {
+   "value": 4,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.FN": {
+   "value": 10,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.F1": {
+   "value": 96.32,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.coverage": {
+   "value": 96.89,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.selective_risk": {
+   "value": 2.14,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.field.course": {
+   "value": 94.82,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.single.field.venue": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.TP": {
+   "value": 163,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.FP": {
+   "value": 24,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.FN": {
+   "value": 30,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.F1": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.coverage": {
+   "value": 96.89,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.selective_risk": {
+   "value": 12.83,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.field.course": {
+   "value": 84.46,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.full.field.venue": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.TP": {
+   "value": 7,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.FP": {
+   "value": 299,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.FN": {
+   "value": 186,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.F1": {
+   "value": 2.81,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.coverage": {
+   "value": 158.55,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.selective_risk": {
+   "value": 97.71,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.field.course": {
+   "value": 17.62,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.field.start": {
+   "value": 91.71,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.field.end": {
+   "value": 21.76,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.qwen.field.venue": {
+   "value": 17.1,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.TP": {
+   "value": 33,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.FP": {
+   "value": 169,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.FN": {
+   "value": 160,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.F1": {
+   "value": 16.71,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.coverage": {
+   "value": 104.66,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.selective_risk": {
+   "value": 83.66,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.field.course": {
+   "value": 45.08,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.field.weekday": {
+   "value": 83.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.field.start": {
+   "value": 83.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.field.end": {
+   "value": 83.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.field.venue": {
+   "value": 18.13,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.TP": {
+   "value": 11,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.FP": {
+   "value": 92,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.FN": {
+   "value": 182,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.F1": {
+   "value": 7.43,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.coverage": {
+   "value": 53.37,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.selective_risk": {
+   "value": 89.32,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.field.course": {
+   "value": 45.08,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.field.weekday": {
+   "value": 83.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.field.start": {
+   "value": 83.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.field.end": {
+   "value": 83.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid_agree.field.venue": {
+   "value": 18.13,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.H-M4.diff": {
+   "value": -69.08,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.H-M4.low": {
+   "value": -89.74,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.H-M4.high": {
+   "value": -53.65,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.pages_with_events.H-M4.diff": {
+   "value": -67.2,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.pages_with_events.H-M4.low": {
+   "value": -89.04,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.pages_with_events.H-M4.high": {
+   "value": -51.28,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "prespecified"
+  },
+  "aucse.hybrid.pages_without_grid": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "descriptive"
+  },
+  "aucse.hybrid.cells": {
+   "value": 251,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "descriptive"
+  },
+  "aucse.hybrid.cells_with_roles": {
+   "value": 202,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "descriptive"
+  },
+  "aucse.hybrid.cells_without_output": {
+   "value": 49,
+   "unit": "",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "descriptive"
+  },
+  "aucse.hybrid.role_audit.course": {
+   "value": 54.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "post hoc"
+  },
+  "aucse.hybrid.role_audit.venue": {
+   "value": 17.28,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_aucse.json",
+   "label": "post hoc"
+  },
+  "bahria.pages": {
+   "value": 115,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "descriptive"
+  },
+  "bahria.reference_events": {
+   "value": 1123,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "descriptive"
+  },
+  "bahria.units": {
+   "value": 115,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "descriptive"
+  },
+  "bahria.single.TP": {
+   "value": 361,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.FP": {
+   "value": 376,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.FN": {
+   "value": 762,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.F1": {
+   "value": 38.82,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.coverage": {
+   "value": 65.63,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.selective_risk": {
+   "value": 51.02,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.field.course": {
+   "value": 61.53,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.field.weekday": {
+   "value": 79.52,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.field.start": {
+   "value": 76.4,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.field.end": {
+   "value": 75.16,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.single.field.venue": {
+   "value": 38.65,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.TP": {
+   "value": 356,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.FP": {
+   "value": 346,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.FN": {
+   "value": 767,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.F1": {
+   "value": 39.01,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.coverage": {
+   "value": 62.51,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.selective_risk": {
+   "value": 49.29,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.field.course": {
+   "value": 61.44,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.field.weekday": {
+   "value": 79.52,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.field.start": {
+   "value": 76.31,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.field.end": {
+   "value": 76.05,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.full.field.venue": {
+   "value": 38.56,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.TP": {
+   "value": 543,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.FP": {
+   "value": 688,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.FN": {
+   "value": 580,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.F1": {
+   "value": 46.13,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.coverage": {
+   "value": 109.62,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.selective_risk": {
+   "value": 55.89,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.field.course": {
+   "value": 88.07,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.field.weekday": {
+   "value": 99.02,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.field.start": {
+   "value": 90.92,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.field.end": {
+   "value": 57.08,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.qwen.field.venue": {
+   "value": 92.61,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.TP": {
+   "value": 635,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.FP": {
+   "value": 182,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.FN": {
+   "value": 488,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.F1": {
+   "value": 65.46,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.coverage": {
+   "value": 72.75,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.selective_risk": {
+   "value": 22.28,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.field.course": {
+   "value": 63.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.field.weekday": {
+   "value": 73.37,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.field.start": {
+   "value": 70.35,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.field.end": {
+   "value": 70.17,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.field.venue": {
+   "value": 67.32,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.TP": {
+   "value": 591,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.FP": {
+   "value": 133,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.FN": {
+   "value": 532,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.F1": {
+   "value": 64.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.coverage": {
+   "value": 64.47,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.selective_risk": {
+   "value": 18.37,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.field.course": {
+   "value": 63.94,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.field.weekday": {
+   "value": 73.37,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.field.start": {
+   "value": 70.35,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.field.end": {
+   "value": 70.17,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid_agree.field.venue": {
+   "value": 67.32,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.H-M4.diff": {
+   "value": 26.45,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.H-M4.low": {
+   "value": 18.98,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.H-M4.high": {
+   "value": 34.21,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.H-qwen.diff": {
+   "value": 19.33,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.H-qwen.low": {
+   "value": 10.7,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.H-qwen.high": {
+   "value": 27.73,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.pages_with_events.H-M4.diff": {
+   "value": 26.45,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.pages_with_events.H-M4.low": {
+   "value": 18.98,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.pages_with_events.H-M4.high": {
+   "value": 34.21,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.pages_with_events.H-qwen.diff": {
+   "value": 19.33,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.pages_with_events.H-qwen.low": {
+   "value": 10.7,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.pages_with_events.H-qwen.high": {
+   "value": 27.73,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "exploratory"
+  },
+  "bahria.hybrid.pages_without_grid": {
+   "value": 16,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "descriptive"
+  },
+  "bahria.hybrid.cells": {
+   "value": 949,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "descriptive"
+  },
+  "bahria.hybrid.cells_with_roles": {
+   "value": 830,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "descriptive"
+  },
+  "bahria.hybrid.cells_without_output": {
+   "value": 119,
+   "unit": "",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "descriptive"
+  },
+  "bahria.hybrid.role_audit.course": {
+   "value": 90.48,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "post hoc"
+  },
+  "bahria.hybrid.role_audit.venue": {
+   "value": 95.18,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_bahria.json",
+   "label": "post hoc"
+  },
+  "tarumt.pages": {
+   "value": 60,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "descriptive"
+  },
+  "tarumt.reference_events": {
+   "value": 553,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "descriptive"
+  },
+  "tarumt.units": {
+   "value": 31,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "descriptive"
+  },
+  "tarumt.single.TP": {
+   "value": 538,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.FP": {
+   "value": 15,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.FN": {
+   "value": 15,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.F1": {
+   "value": 97.29,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.coverage": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.selective_risk": {
+   "value": 2.71,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.field.course": {
+   "value": 97.47,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.single.field.venue": {
+   "value": 97.29,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.TP": {
+   "value": 538,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.FP": {
+   "value": 2,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.FN": {
+   "value": 15,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.F1": {
+   "value": 98.44,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.coverage": {
+   "value": 97.65,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.selective_risk": {
+   "value": 0.37,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.field.course": {
+   "value": 97.47,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.full.field.venue": {
+   "value": 97.29,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.TP": {
+   "value": 45,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.FP": {
+   "value": 1036,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.FN": {
+   "value": 508,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.F1": {
+   "value": 5.51,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.coverage": {
+   "value": 195.48,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.selective_risk": {
+   "value": 95.84,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.field.course": {
+   "value": 86.26,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.field.weekday": {
+   "value": 90.78,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.field.start": {
+   "value": 35.44,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.field.end": {
+   "value": 24.77,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.qwen.field.venue": {
+   "value": 78.84,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.TP": {
+   "value": 276,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.FP": {
+   "value": 144,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.FN": {
+   "value": 277,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.F1": {
+   "value": 56.73,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.coverage": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.selective_risk": {
+   "value": 34.29,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.field.course": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.field.weekday": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.field.start": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.field.end": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.field.venue": {
+   "value": 49.91,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.TP": {
+   "value": 231,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.FP": {
+   "value": 118,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.FN": {
+   "value": 322,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.F1": {
+   "value": 51.22,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.coverage": {
+   "value": 63.11,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.selective_risk": {
+   "value": 33.81,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.field.course": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.field.weekday": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.field.start": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.field.end": {
+   "value": 75.95,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid_agree.field.venue": {
+   "value": 49.91,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.H-M4.diff": {
+   "value": -41.71,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.H-M4.low": {
+   "value": -58.14,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.H-M4.high": {
+   "value": -29.12,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.H-qwen.diff": {
+   "value": 51.22,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.H-qwen.low": {
+   "value": 35.83,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.H-qwen.high": {
+   "value": 63.41,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.pages_with_events.H-M4.diff": {
+   "value": -41.71,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.pages_with_events.H-M4.low": {
+   "value": -58.24,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.pages_with_events.H-M4.high": {
+   "value": -29.18,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.pages_with_events.H-qwen.diff": {
+   "value": 51.22,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.pages_with_events.H-qwen.low": {
+   "value": 35.73,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.pages_with_events.H-qwen.high": {
+   "value": 63.16,
+   "unit": "points",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "exploratory"
+  },
+  "tarumt.hybrid.pages_without_grid": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "descriptive"
+  },
+  "tarumt.hybrid.cells": {
+   "value": 553,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "descriptive"
+  },
+  "tarumt.hybrid.cells_with_roles": {
+   "value": 420,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "descriptive"
+  },
+  "tarumt.hybrid.cells_without_output": {
+   "value": 133,
+   "unit": "",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "descriptive"
+  },
+  "tarumt.hybrid.role_audit.course": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "post hoc"
+  },
+  "tarumt.hybrid.role_audit.venue": {
+   "value": 65.71,
+   "unit": "%",
+   "source": "stair-auto/results/results_H_tarumt.json",
+   "label": "post hoc"
+  },
+  "dev.dev2.hybrid.F1": {
+   "value": 95.62,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "exploratory"
+  },
+  "dev.dev2.full.F1": {
+   "value": 96.47,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "exploratory"
+  },
+  "dev.dev2.pages": {
+   "value": 24,
+   "unit": "",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "descriptive"
+  },
+  "dev.dev26.hybrid.F1": {
+   "value": 97.56,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "exploratory"
+  },
+  "dev.dev26.full.F1": {
+   "value": 98.39,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "exploratory"
+  },
+  "dev.dev26.pages": {
+   "value": 24,
+   "unit": "",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "descriptive"
+  },
+  "dev.dsu.hybrid.F1": {
+   "value": 89.02,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "exploratory"
+  },
+  "dev.dsu.full.F1": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "exploratory"
+  },
+  "dev.dsu.pages": {
+   "value": 24,
+   "unit": "",
+   "source": "stair-auto/results/dev_h.json",
+   "label": "descriptive"
+  },
+  "dev.tarumt202305.hybrid.F1": {
+   "value": 83.38,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "exploratory"
+  },
+  "dev.tarumt202305.full.F1": {
+   "value": 94.02,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "exploratory"
+  },
+  "dev.tarumt202305.hybrid_pages": {
+   "value": 13,
+   "unit": "",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "descriptive"
+  },
+  "dev.tarumt202305.full_batch_pages": {
+   "value": 109,
+   "unit": "",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "descriptive"
+  },
+  "dev.tarumt202205.hybrid.F1": {
+   "value": 37.59,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "exploratory"
+  },
+  "dev.tarumt202205.full.F1": {
+   "value": 98.04,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "exploratory"
+  },
+  "dev.tarumt202205.hybrid_pages": {
+   "value": 11,
+   "unit": "",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "descriptive"
+  },
+  "dev.tarumt202205.full_batch_pages": {
+   "value": 64,
+   "unit": "",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "descriptive"
+  },
+  "dev.hybrid.mean_F1": {
+   "value": 86.42,
+   "unit": "%",
+   "source": "stair-auto/results/dev_h_sessions.json",
+   "label": "exploratory"
+  },
+  "hybrid.similarity": {
+   "value": 0.6,
+   "unit": "",
+   "source": "stair-auto/results/freeze_h.json",
+   "label": "descriptive"
+  },
+  "hybrid.min_share": {
+   "value": 0.3,
+   "unit": "",
+   "source": "stair-auto/results/freeze_h.json",
+   "label": "descriptive"
+  },
+  "aucse.posthoc.single.TP": {
+   "value": 183,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.FP": {
+   "value": 4,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.FN": {
+   "value": 10,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.F1": {
+   "value": 96.32,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.coverage": {
+   "value": 96.89,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.selective_risk": {
+   "value": 2.14,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.field.course": {
+   "value": 94.82,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.single.field.venue": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.TP": {
+   "value": 163,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.FP": {
+   "value": 24,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.FN": {
+   "value": 30,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.F1": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.coverage": {
+   "value": 96.89,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.selective_risk": {
+   "value": 12.83,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.field.course": {
+   "value": 84.46,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.A.field.venue": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.TP": {
+   "value": 183,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.FP": {
+   "value": 4,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.FN": {
+   "value": 10,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.F1": {
+   "value": 96.32,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.coverage": {
+   "value": 96.89,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.selective_risk": {
+   "value": 2.14,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.field.course": {
+   "value": 94.82,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.B.field.venue": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.TP": {
+   "value": 163,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.FP": {
+   "value": 24,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.FN": {
+   "value": 30,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.F1": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.coverage": {
+   "value": 96.89,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.selective_risk": {
+   "value": 12.83,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.field.course": {
+   "value": 84.46,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.AB.field.venue": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.TP": {
+   "value": 163,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.FP": {
+   "value": 24,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.FN": {
+   "value": 30,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.F1": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.coverage": {
+   "value": 96.89,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.selective_risk": {
+   "value": 12.83,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.field.course": {
+   "value": 84.46,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.field.weekday": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.field.start": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.field.end": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full.field.venue": {
+   "value": 100.0,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.protocol_batch.single.F1": {
+   "value": 96.32,
+   "unit": "%",
+   "source": "raw_normal.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.protocol_batch.A.F1": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "raw_normal.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.protocol_batch.B.F1": {
+   "value": 96.32,
+   "unit": "%",
+   "source": "raw_normal.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.protocol_batch.AB.F1": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "raw_normal.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.protocol_batch.full.F1": {
+   "value": 85.79,
+   "unit": "%",
+   "source": "raw_normal.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full-single.diff": {
+   "value": -10.53,
+   "unit": "points",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full-single.low": {
+   "value": -29.17,
+   "unit": "points",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.posthoc.full-single.high": {
+   "value": 0.0,
+   "unit": "points",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "aucse.teacher_strings": {
+   "value": 25,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "descriptive"
+  },
+  "mech.right_to_wrong": {
+   "value": 20,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.wrong_to_right": {
+   "value": 0,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.engineering_I": {
+   "value": 8,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.engineering_II": {
+   "value": 8,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.c_programming": {
+   "value": 4,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.short_cells_course_as_teacher": {
+   "value": 6,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.cut_cells_all_readings_engineering": {
+   "value": 16,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.c_programming_cells_all_readings_right": {
+   "value": 4,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.cells_read_with_gap": {
+   "value": 2,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.readers": {
+   "value": 6,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "descriptive"
+  },
+  "mech.A_without_removal.TP": {
+   "value": 179,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.A_without_removal.FP": {
+   "value": 8,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.A_without_removal.FN": {
+   "value": 14,
+   "unit": "",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "mech.A_without_removal.F1": {
+   "value": 94.21,
+   "unit": "%",
+   "source": "stair-auto-cache/h_final/aucse/base.pkl (make_round9.py)",
+   "label": "post hoc"
+  },
+  "qwen_venue.total": {
+   "value": 306,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "qwen_venue.not_room_code": {
+   "value": 269,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "qwen_venue.empty": {
+   "value": 76,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "qwen_venue.course_name": {
+   "value": 84,
+   "unit": "",
+   "source": "stair-auto/results/preds_h/aucse/preds.json (make_round9.py)",
+   "label": "post hoc"
+  },
+  "qwen_venue.rule": {
+   "value": "not a full match of AU\\d[- ]?\\d{3,4}[A-Z]? after collapsing white space",
+   "unit": "",
+   "source": "stair-auto/stairauto/ref_aucse.py ROOM",
+   "label": "descriptive"
+  },
+  "ref.pages": {
+   "value": 42,
+   "unit": "",
+   "source": "external-aucse PDF text layer (make_round9.py, stairauto/ref_aucse.py)",
+   "label": "descriptive"
+  },
+  "ref.pages_with_events": {
+   "value": 28,
+   "unit": "",
+   "source": "external-aucse PDF text layer (make_round9.py, stairauto/ref_aucse.py)",
+   "label": "descriptive"
+  },
+  "ref.events": {
+   "value": 193,
+   "unit": "",
+   "source": "external-aucse PDF text layer (make_round9.py, stairauto/ref_aucse.py)",
+   "label": "descriptive"
+  },
+  "ref.excluded_no_room": {
+   "value": 58,
+   "unit": "",
+   "source": "external-aucse PDF text layer (make_round9.py, stairauto/ref_aucse.py)",
+   "label": "descriptive"
+  },
+  "ref.programmes": {
+   "value": 21,
+   "unit": "",
+   "source": "external-aucse PDF text layer (make_round9.py, stairauto/ref_aucse.py)",
+   "label": "descriptive"
+  },
+  "ref.programmes_with_events": {
+   "value": 14,
+   "unit": "",
+   "source": "external-aucse PDF text layer (make_round9.py, stairauto/ref_aucse.py)",
+   "label": "descriptive"
+  },
+  "ref.room_strings": {
+   "value": 205,
+   "unit": "",
+   "source": "external-aucse PDF text layer (make_round9.py, stairauto/ref_aucse.py)",
+   "label": "descriptive"
+  },
+  "ref.room_strings_in_page_headers": {
+   "value": 12,
+   "unit": "",
+   "source": "external-aucse PDF text layer (make_round9.py, stairauto/ref_aucse.py)",
+   "label": "descriptive"
+  },
+  "search.min_events": {
+   "value": 300,
+   "unit": "",
+   "source": "stair-auto/results/rounds.md (candidate rules of the confirmatory search)",
+   "label": "descriptive"
+  },
+  "chula.not_whole_columns_cells": {
+   "value": 6,
+   "unit": "",
+   "source": "stair-auto/results/rounds.md (round 9, stage 1)",
+   "label": "descriptive"
+  },
+  "chula.cells": {
+   "value": 118,
+   "unit": "",
+   "source": "stair-auto/results/rounds.md (round 9, stage 1)",
+   "label": "descriptive"
+  },
+  "chula.share": {
+   "value": 5.08,
+   "unit": "%",
+   "source": "stair-auto/results/rounds.md (round 9, stage 1)",
+   "label": "descriptive"
+  }
+ }
+}
